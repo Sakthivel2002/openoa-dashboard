@@ -33,17 +33,22 @@ A modern, responsive wind farm monitoring dashboard built using React, Tailwind 
 ## 📦 Installation & Running Locally
 
 1. Clone the Repository
+   
 git clone https://github.com/Sakthivel2002/openoa-dashboard.git
+
 cd openoa-dashboard
 
 
 2. Install Dependencies
+
 npm install
 
 
 3. Run Development Server
+   
 npm run dev
 
 
 4. Open in Browser
+
 http://localhost:5173
